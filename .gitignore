@@ -1,0 +1,38 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+kinopoisk_exporter.log
+
+# Output files
+*.csv
+!example_output.csv
+
+# Debug files
+debug_*.html
+
+# Cookies (sensitive)
+cookies.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test files
+test_*.py
